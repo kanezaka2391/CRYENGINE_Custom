@@ -1,0 +1,17 @@
+{
+  "OutputFoldersPerTargetSystem": {
+    "Local Machine": [
+      "Solutions\\Win64_Debug",
+      "out\\install\\Windows x64 Debug",
+      "Solutions\\Win64_Profile",
+      "out\\install\\Windows x64 Profile",
+      "Solutions\\Win64_Release",
+      "out\\install\\Windows x64 Release"
+    ]
+  },
+  "ExpandedNodes": [
+    ""
+  ],
+  "SelectedNode": "\\squish.sln (Code\\SDKs\\squish-ccr\\vs7\\squish.sln)",
+  "PreviewInSolutionExplorer": false
+}
